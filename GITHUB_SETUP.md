@@ -25,7 +25,7 @@ After creating the repository, GitHub will show you commands. Run these:
 cd /Users/mosesgonzales/Desktop/MyDealer-API
 
 # Add remote (replace YOUR_USERNAME with your GitHub username)
-git remote add origin https://github.com/YOUR_USERNAME/GonZoAg-Manager.git
+git remote add origin https://github.com/moegon/GonZoAg-Manager.git
 
 # Or if using SSH:
 git remote add origin git@github.com:YOUR_USERNAME/GonZoAg-Manager.git
