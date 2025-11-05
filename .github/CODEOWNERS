@@ -1,0 +1,21 @@
+# Default owners for everything in the repo
+* @mosesgonzales
+
+# Backend
+/backend/ @mosesgonzales
+
+# Dashboard API
+/dashboard-api/ @mosesgonzales
+
+# Admin UI
+/admin-ui/ @mosesgonzales
+
+# Frontend
+/frontend/ @mosesgonzales
+
+# Documentation
+/docs/ @mosesgonzales
+
+# CI/CD
+/.github/ @mosesgonzales
+
