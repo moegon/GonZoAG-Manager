@@ -82,7 +82,6 @@ git checkout develop
    - Select: `lint-and-test-frontend`
 
 ## Step 7: Set Up GitHub Secrets (for CI/CD)
-
 If using GitHub Actions for releases, add secrets:
 
 1. Go to repository Settings → Secrets and variables → Actions
